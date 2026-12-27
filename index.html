@@ -1,0 +1,55 @@
+<meta charset="utf-8">
+<title>MLG Study Companion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+    svg: { fontCache: 'global' },
+    startup: { typeset: false }
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" async></script>
+
+<div class="topbar"><button id="menubtn" type="button" aria-label="Open course map">☰ Topics</button><span>MLG Study Companion</span></div>
+<div class="shell">
+  <aside class="side" aria-label="Course map">
+    <a class="brand" href="#">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <path d="M8 9 L26 8 M8 9 L12 25 M26 8 L12 25 M26 8 L27 25" stroke="currentColor" stroke-width="2" fill="none" opacity=".55"/>
+        <circle cx="8" cy="9" r="5" fill="#4C8DF0"/><circle cx="26" cy="8" r="5" fill="#4C8DF0"/><circle cx="12" cy="25" r="5" fill="#F2855F"/><circle cx="27" cy="25" r="4" fill="#4C8DF0"/>
+      </svg>
+      <span><b>MLG Study Companion</b><small>Machine Learning on Graphs · 2025/26</small></span>
+    </a>
+    <nav id="nav"></nav>
+    <div class="side-foot">Unofficial: it accompanies the course material and does not replace it. It may contain mistakes.<br><br>Progress is saved in this browser.</div>
+  </aside>
+  <main id="main"></main>
+</div>
+
+<script src="core.js"></script>
+<!--TOPICS-->
+<script src="topics/home.js"></script>
+<script src="topics/00-ml-toolbox.js"></script>
+<script src="topics/02-graphs-repr.js"></script>
+<script src="topics/03-beyond-simple.js"></script>
+<script src="topics/04-tasks-tools.js"></script>
+<script src="topics/05-node-features.js"></script>
+<script src="topics/06-graphlets.js"></script>
+<script src="topics/07-link-heuristics.js"></script>
+<script src="topics/08-label-prop.js"></script>
+<script src="topics/09-label-spreading.js"></script>
+<script src="topics/10-embed-factor.js"></script>
+<script src="topics/11-random-walks.js"></script>
+<script src="topics/12-gnn-basics.js"></script>
+<script src="topics/13-gnn-aggregators.js"></script>
+<script src="topics/14-gnn-depth.js"></script>
+<script src="topics/15-gnn-practice.js"></script>
+<script src="topics/16-knowledge-graphs.js"></script>
+<script src="topics/17-graph-transformers.js"></script>
+<script src="topics/18-temporal.js"></script>
+<script src="topics/99-papers.js"></script>
+<!--/TOPICS-->
+<script>MLG.boot();</script>
